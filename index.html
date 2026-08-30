@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMPN 1 SUMBERREJO</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        nav {
+            background-color: #007BFF;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        nav img {
+            height: 65px;
+            margin-right: 15px;
+        }
+
+        nav h1 {
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+        nav a.active {
+            border-bottom: 2px solid white;
+        }
+
+        nav a:hover {
+            color: yellow;
+            border-bottom: 2px solid yellow;
+        }
+        .header {
+            background-color: #007BFF;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .header img:hover {
+            transform:translateY(-10px);
+            transition: 0.7s ease;
+        }
+
+        .sambutan {
+            display: flex;
+            gap: 25px;
+            padding: 40px;
+            background: white;
+            align-items: center;
+        }
+
+        .sambutan img {
+            width: 280px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .sambutan-text {
+            flex: 1;
+            line-height: 1.8;
+        }
+
+        .sambutan-text h2 {
+            margin-bottom: 15px;
+            color: #007BFF;
+        }
+
+        .unggulan {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .unggulan h2 {
+            margin-bottom: 25px;
+            color: #007BFF;
+        }
+
+        .box {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .item {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            width: 250px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .item:hover {
+            transform: translateY(-10px);
+            background: #007BFF;
+            color: white;
+        }
+
+        .status {
+            display: flex;
+            justify-content: space-around;
+            background: #007BFF;
+            color: white;
+            padding: 30px;
+            margin: 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .status div {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: slategray;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        footer h2 {
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="aset/logo spensas.png" alt="Logo">
+            <h1>SMP Negeri 1 Sumberrejo</h1>
+        </div>
+
+        <div>
+            <a href="index.html" class="active">Home</a>
+            <a href="profil.html">Profil</a>
+            <a href="prestasi.html">Prestasi</a>
+            <a href="galeri.html">Galeri</a>
+            <a href="spmb.html">SPMB</a>
+        </div>
+    </nav>
+
+
+    <div class="header">
+        <img src="aset/logo spensas.png" alt="smpn1sumberrejo">
+        <h1>Selamat Datang di Website SMP Negeri 1 Sumberrejo</h1>
+        <p>Unggul dalam prestasi,Berkarakter,Berbudidaya lingkungan,Dan Berdasarkan iman dan takwa</p>
+    </div>
+
+    <div class="sambutan">
+
+        <img src="aset/fotokepalasekolah.jpg" alt="Kepala Sekolah">
+
+        <div class="sambutan-text">
+
+            <h2>Sambutan Kepala Sekolah</h2>
+
+            <p>Assalamualaikum wr wb. Salam sejahtera untuk kita semua.Saya selaku Kepala Sekolah SMP Negeri 1 Sumberrejo mengucapkan selamat datang di website resmi sekolah kami.</p>
+            <br>
+            <p>Kami berkomitmen memberikan pendidikan terbaik,membangun karakter unggul,dan menciptakan generasi berprestasi.</p>
+            <br>
+            <p>Semoga website ini menjadi sarana informasi,komunikasi, dan inspirasi bagi seluruh warga sekolah.</p>
+
+        </div>
+
+    </div>
+
+    <div class="unggulan">
+
+        <h2>Keunggulan Sekolah</h2>
+        <div class="box">
+
+            <div class="item">
+                <p> 🏫 <br><br>Fasilitas Lengkap</p>
+            </div>
+
+            <div class="item">
+               <p> 👨‍🏫 <br><br>Guru Berpengalaman</p>
+            </div>
+
+            <div class="item">
+                <p> 🏆 <br><br>Prestasi Akademik & Non Akademik</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="status">
+
+        <div>
+            800+ <br>
+            Siswa
+        </div>
+
+        <div>
+            50+ <br>
+            Guru
+        </div>
+
+        <div>
+            200+ <br>
+            Prestasi
+        </div>
+
+    </div>
+
+    <footer>
+
+        <h2>Kontak</h2>
+        <p>Alamat : Jl. Raya Sumber Rejo No.151, Prayungan, <br>Kec. Sumberejo, Kabupaten Bojonegoro, Jawa Timur 62191</p>
+        <br>
+        <p>Telepon: (0353) 331375</p>
+        <p>Tiktok : smpn1sumberrejo</p>
+        <p>Facebook : Smpnsatu Sumberrejo</p>
+        <p>Intagram : smpn1_sumberrejo</p>
+        <p>Youtube : SPENSASTV CHANEL</p>
+        <p>email: smpn1Sumberrejo@email.com</p>
+
+        <br>
+
+        <p>&copy; 2026 SMP Negeri 1 Sumberrejo.</p>
+
+    </footer>
+
+</body>
+</html>

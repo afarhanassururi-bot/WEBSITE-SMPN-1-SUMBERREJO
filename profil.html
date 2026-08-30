@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMPN 1 SUMBERREJO</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        nav {
+            background-color: #007BFF;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        nav img {
+            height: 65px;
+            margin-right: 15px;
+        }
+
+        nav h1 {
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+        nav a.active {
+            border-bottom: 2px solid white;
+        }
+
+        nav a:hover {
+            color: yellow;
+            border-bottom: 2px solid yellow;
+        }
+        .sejarah {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .sejarah h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #007BFF;
+        }
+        .sejarah p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+            color: white;
+            background-color: #007BFF;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .visi-misi {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .visi-misi h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #007BFF;         
+        }
+        .visi-misi p {
+            margin-bottom: 15px;            
+            line-height: 1.6;   
+            color: white;
+            background-color: #007BFF;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .visi-misi ul {
+           
+            color: white;
+            background-color: #007BFF;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .identitassekolah {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .identitassekolah h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #007BFF;
+        }       
+        .identitassekolah p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+            color: white;
+            background-color: #007BFF;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .fasilitas {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .fasilitas h2 {
+            text-align: center;
+            margin-bottom: 20px;            
+            color: #007BFF;
+        }
+        .fasilitas p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+            color: white;
+            background-color: #007BFF;
+            padding: 15px;      
+            border-radius: 5px;
+        }
+        .fasilitas ul {
+            color: white;       
+            background-color: #007BFF;
+            padding: 20px;
+            border-radius: 5px;
+        }   
+        .ekstrakurikuler {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .ekstrakurikuler h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #007BFF;
+        }
+        .ekstrakurikuler p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+            color: white;
+            background-color: #007BFF;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .ekstrakurikuler ul {            
+            color: white;
+            background-color: #007BFF;
+            padding: 20px;
+            border-radius: 5px;
+        }   
+        footer {
+            background-color: slategray;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        footer h2 {
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+    
+         </style>
+</head>
+<body>
+    
+    <nav>
+        <div class="logo">
+            <img src="aset/logo spensas.png" alt="Logo">
+            <h1>SMP Negeri 1 Sumberrejo</h1>
+        </div>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="profil.html"  class="active">Profil</a>
+            <a href="prestasi.html">Prestasi</a>
+            <a href="galeri.html">Galeri</a>
+            <a href="spmb.html">SPMB</a>
+        </div>
+    </nav>
+    <div class="sejarah">
+        <h2>SEJARAH SMP N 1 SUMBERREJO</h2>
+        <P>SMP Negeri 1 Sumberrejo adalah lembaga pendidikan menengah pertama negeri yang berlokasi di Kecamatan Sumberrejo, Kabupaten Bojonegoro, Jawa Timur. Sekolah ini didirikan pada tanggal 1 April 1979 berdasarkan Nomor SK Pendirian 0188/0/1979 dan berada dalam naungan Kementerian Pendidikan dan Kebudayaan.</P>
+        <P>Sejak didirikan, SMP Negeri 1 Sumberrejo telah berkomitmen untuk memberikan pendidikan berkualitas kepada siswa-siswinya. Sekolah ini memiliki visi untuk menjadi lembaga pendidikan yang unggul dalam prestasi akademik dan non-akademik, serta mampu mencetak generasi muda yang berkarakter dan siap menghadapi tantangan masa depan.</P>
+        <P>Dengan dukungan tenaga pendidik yang kompeten dan fasilitas yang memadai, SMP Negeri 1 Sumberrejo terus berupaya meningkatkan kualitas pendidikan dan menciptakan lingkungan belajar yang kondusif bagi para siswa. Sekolah ini juga aktif dalam berbagai kegiatan ekstrakurikuler dan prestasi, baik di tingkat lokal maupun nasional, yang menunjukkan komitmen mereka dalam mengembangkan potensi siswa secara menyeluruh.</P>
+    </div>
+    <div class="visi-misi">
+        <h2>VISI DAN MISI SMP N 1 SUMBERREJO</h2>
+        <P><b>Visi:</b></P>
+        <p>Unggul dalam prestasi,Berkarakter,Berbudidaya lingkungan,Dan Berdasarkan iman dan takwa</p>
+        <br>
+        <br>
+        <P><b>Misi:</b>
+        <ul>
+            <li>Meningkatkan prestasi akademik dan non-akademik siswa.</li>
+            <li>Menanamkan nilai-nilai keimanan dan ketaqwaan (IMTAQ).</li>
+            <li>Membentuk karakter berbudi pekerti luhur.</li>
+        </ul>
+    </div>
+    <div class="identitassekolah">
+        <h2>IDENTITAS SEKOLAH</h2>
+        <P><b>Nama Sekolah:</b> SMP Negeri 1 Sumberrejo</P>
+        <P><b>NPSN:</b> 20504409</P>
+        <P><b>Alamat:</b> Jl. Raya Sumber Rejo No.151, Prayungan, Kec. Sumberejo, Kabupaten Bojonegoro, Jawa Timur 62191</P>
+        <P><b>AKREDITASI:</b> A</P>
+        <p><b>Tipe Sekolah:</b> Negeri</p>
+        <P><b>Telepon:</b> (0353) 331375</P>
+        <P><b>Email:</b> smpn1Sumberrejo@email.com</P>
+    </div>
+    <div class="fasilitas">
+        <h2>FASILITAS SEKOLAH</h2>
+        <P>SMP Negeri 1 Sumberrejo menyediakan berbagai fasilitas untuk mendukung proses pembelajaran dan pengembangan siswa, antara lain:</P>
+        <ul>
+            <li>Ruang Kelas yang nyaman.</li>
+            <li>Laboratorium IPA untuk praktikum sains.</li>
+            <li>Perpustakaan dengan koleksi buku yang lengkap.</li>
+            <li>Lapangan olahraga untuk berbagai kegiatan olahraga.</li>
+            <li>Ruang komputer dengan akses internet untuk mendukung pembelajaran digital.</li>
+        </ul>
+    </div>
+    <div class="ekstrakurikuler">
+            <h2>EKSTRAKURIKULER</h2>
+            <P>SMP Negeri 1 Sumberrejo juga menawarkan berbagai kegiatan ekstrakurikuler untuk mengembangkan minat dan bakat siswa, seperti:</P>
+            <ul>
+                <li>Pramuka</li>
+                <li>Bulu tangkis</li>
+                <li>Seni Tari</li>
+                <li>Futsal</li>
+                <li>Volly</li>
+                <li>PMR (Palang Merah Remaja)</li>
+            </ul>
+    </div>
+
+
+    <footer>
+
+        <h2>Kontak</h2>
+        <p>Alamat : Jl. Raya Sumber Rejo No.151, Prayungan, <br>Kec. Sumberejo, Kabupaten Bojonegoro, Jawa Timur 62191</p>
+        <br>
+        <p>Telepon: (0353) 331375</p>
+        <p>Tiktok : smpn1sumberrejo</p>
+        <p>Facebook : Smpnsatu Sumberrejo</p>
+        <p>Intagram : smpn1_sumberrejo</p>
+        <p>Youtube : SPENSASTV CHANEL</p>
+        <p>email: smpn1Sumberrejo@email.com</p>
+
+        <br>
+
+        <p>&copy; 2026 SMP Negeri 1 Sumberrejo.</p>
+
+    </footer> 
+
+</body>
